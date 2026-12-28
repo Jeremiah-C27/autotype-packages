@@ -15,8 +15,9 @@ jobs:
         shell: pwsh
         run: |
           Install-Module -Name Microsoft.WinGet.Client -Force -Repository PSGallery
-          Repair-WinGetPackageManager -AllUsers -Force
+          Repair-WinGetPackageManager -Latest -AllUsers -Force
           $winget = (Get-Command winget -ErrorAction Stop).Source
+          & $winget --version
           $version = (Get-Content version.txt).Trim()
           $manifest = "winget/manifests/j/JeremiahC27/Autotype/$version"
           & $winget validate $manifest --disable-interactivity

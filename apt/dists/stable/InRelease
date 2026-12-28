@@ -1,31 +1,31 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
-Valid-Until: Sun, 28 Mar 2027 08:13:40 GMT
+Valid-Until: Sun, 28 Mar 2027 08:16:43 GMT
 Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 28 Dec 2026 08:13:40 +0000
+Date: Mon, 28 Dec 2026 08:16:43 +0000
 Label: Autotype
 Origin: Autotype
 Suite: stable
 MD5Sum:
  9eccb7a1183fd3efbc46afbc3e82a10e             1958 main/binary-amd64/Packages
- 91b058152f1507dd7626ebcba548ed76              758 main/binary-amd64/Packages.gz
+ 3686ba43b892350cab6ff548a343780f              758 main/binary-amd64/Packages.gz
 SHA1:
  03edd02a82f936c320ad8c9ec0ae4c008a587d32             1958 main/binary-amd64/Packages
- b9be7802d93c325281b0c2460446b9bf87a2fcdc              758 main/binary-amd64/Packages.gz
+ 3ffdb15e52eca5398f339f00c16972484cc896cf              758 main/binary-amd64/Packages.gz
 SHA256:
  d6cd7ec58f00504881ee4ba9b8a15daf5c205d0361ddee320655ed80d44d5a37             1958 main/binary-amd64/Packages
- 2b7b798d97711e78fdeed78199e708e592718643fd9e09536c0b8f320e0e6c93              758 main/binary-amd64/Packages.gz
+ b23d19e8f1b100b94d0707f65bae99442effb3093021c2e8cee87efe042ec9d8              758 main/binary-amd64/Packages.gz
 SHA512:
  2e73523b202a199c1e5fad716f26f67fd4bff6a3759a9a4387017c73791cd47495e8f907e621ddc25b068355ef634fa34f9af54656bb5cea70a729ce79dc9d03             1958 main/binary-amd64/Packages
- 6cf9c5860e460ce91cf4fbeeb4c7c0f4eb03421744b3aae5ff650f8ce678e5481e53110fd317c0d01ceef5cd810ce3f93982c3d3d14862f888ba9686aa291701              758 main/binary-amd64/Packages.gz
+ 75f003e717550f3d73e8e0c27c674f7e6d51e1bbdf62ce84a09cc8d68958b20c693e12e1734b83a2f7fafb7f7790268c37dcfff1f2f7678523ff427a13d2ae6a              758 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQTXgAySIH957WneizHPdZYS7bP9JAUCazIaNAAKCRDPdZYS7bP9
-JL/uAQCN7pMfNNLZL7dKbIpY/Lpd/iVYlqYLztzdHF77PSVaLAEAsc+E5KMIX1PB
-MqU/LJkzE3DPnApNiw779oCOFQmFlgA=
-=LtCY
+iHUEARYIAB0WIQTXgAySIH957WneizHPdZYS7bP9JAUCazIa6wAKCRDPdZYS7bP9
+JMOHAP9HlTQ27K7TyhUQ7zeXToOcFyJKfhDaeLenLGNueOcx8gD/SkNsWxzOqRmW
+UIsVM/1mBNMKCxXQNhHYqUPHvpBzYAo=
+=Gicv
 -----END PGP SIGNATURE-----

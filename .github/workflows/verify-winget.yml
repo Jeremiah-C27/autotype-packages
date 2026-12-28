@@ -11,11 +11,27 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - name: Install and validate winget
+      - name: Install the signed WinGet client for the runner user
+        shell: powershell
+        run: |
+          $release = 'https://github.com/microsoft/winget-cli/releases/download/v1.30.320'
+          $files = @{
+            'DesktopAppInstaller_Dependencies.zip' = '30201a7a84d2204ec2f22729794f86f726cde5c6f33437d1e54a2bc113b500a0'
+            'Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle' = 'b2e5161a4e767b18965712a709ddb1b9c01e277a315deb0e125637fa2e627a3c'
+          }
+          Set-Location $env:RUNNER_TEMP
+          foreach ($file in $files.Keys) {
+            curl.exe -fsSL --retry 3 "$release/$file" -o $file
+            if ($LASTEXITCODE -ne 0 -or (Get-FileHash $file).Hash -ne $files[$file]) { throw "Invalid download for $file" }
+          }
+          Expand-Archive DesktopAppInstaller_Dependencies.zip -DestinationPath dependencies
+          $dependencies = @(Get-ChildItem dependencies\x64 -File | ForEach-Object FullName)
+          if (-not $dependencies) { throw "WinGet x64 dependencies missing" }
+          Add-AppxPackage -Path .\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle -DependencyPath $dependencies
+          "$env:LOCALAPPDATA\Microsoft\WindowsApps" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+      - name: Validate the manifest and test the installer
         shell: pwsh
         run: |
-          Install-Module -Name Microsoft.WinGet.Client -Force -Repository PSGallery
-          Repair-WinGetPackageManager -Latest -AllUsers -Force
           $winget = (Get-Command winget -ErrorAction Stop).Source
           & $winget --version
           $version = (Get-Content version.txt).Trim()

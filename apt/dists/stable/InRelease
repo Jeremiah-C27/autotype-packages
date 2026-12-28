@@ -1,31 +1,31 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
-Valid-Until: Mon, 01 Mar 2027 22:41:11 GMT
+Valid-Until: Sun, 28 Mar 2027 08:13:40 GMT
 Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 01 Dec 2026 22:41:11 +0000
+Date: Mon, 28 Dec 2026 08:13:40 +0000
 Label: Autotype
 Origin: Autotype
 Suite: stable
 MD5Sum:
- d35751fa6f0f10f146fa149bd5d47c2c              979 main/binary-amd64/Packages
- 72b86a734786a891dd94cb9c76865706              624 main/binary-amd64/Packages.gz
+ 9eccb7a1183fd3efbc46afbc3e82a10e             1958 main/binary-amd64/Packages
+ 91b058152f1507dd7626ebcba548ed76              758 main/binary-amd64/Packages.gz
 SHA1:
- 1c96e0e0ea6c398311e74e3138fab881a8e0e5d7              979 main/binary-amd64/Packages
- 89b1a63898ef10984f325ed9e112c2a64c856e93              624 main/binary-amd64/Packages.gz
+ 03edd02a82f936c320ad8c9ec0ae4c008a587d32             1958 main/binary-amd64/Packages
+ b9be7802d93c325281b0c2460446b9bf87a2fcdc              758 main/binary-amd64/Packages.gz
 SHA256:
- 9edce04ba5d9a8cd94c674e2b9b71764b473e8f8d7dc6d9cdc8163c0206707e8              979 main/binary-amd64/Packages
- 40805bb6202c2b97a5b1adebb0dce493a37587bd36b42524836a2359f62b8819              624 main/binary-amd64/Packages.gz
+ d6cd7ec58f00504881ee4ba9b8a15daf5c205d0361ddee320655ed80d44d5a37             1958 main/binary-amd64/Packages
+ 2b7b798d97711e78fdeed78199e708e592718643fd9e09536c0b8f320e0e6c93              758 main/binary-amd64/Packages.gz
 SHA512:
- cfaa745c414cf27afbd7048b9e52b9ea94e8be5e05d62e3c00d24aec07218a1b3acc06a956b2aca50a80b873dfdf8e6b62409cc6de3944278bd4896d771bbb29              979 main/binary-amd64/Packages
- 5001a68b5cce2dc26527b54281a3d1c431fae2dac28ef13a03279e6d7e87cd3b3295e62fbe48e3093b7733fd258ff3a88fcb92c891ba0b8b7124c62a47747022              624 main/binary-amd64/Packages.gz
+ 2e73523b202a199c1e5fad716f26f67fd4bff6a3759a9a4387017c73791cd47495e8f907e621ddc25b068355ef634fa34f9af54656bb5cea70a729ce79dc9d03             1958 main/binary-amd64/Packages
+ 6cf9c5860e460ce91cf4fbeeb4c7c0f4eb03421744b3aae5ff650f8ce678e5481e53110fd317c0d01ceef5cd810ce3f93982c3d3d14862f888ba9686aa291701              758 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQTXgAySIH957WneizHPdZYS7bP9JAUCaw9NBwAKCRDPdZYS7bP9
-JLu3AQD2lcByNKM28g+fi9bVqwSqIYHlmwTHDQv88/MakFZirQEAjlnQUqxWNDf6
-zpQhpt3MqoWFXy4O1Uod3sWJKCL1HAc=
-=YbKi
+iHUEARYIAB0WIQTXgAySIH957WneizHPdZYS7bP9JAUCazIaNAAKCRDPdZYS7bP9
+JL/uAQCN7pMfNNLZL7dKbIpY/Lpd/iVYlqYLztzdHF77PSVaLAEAsc+E5KMIX1PB
+MqU/LJkzE3DPnApNiw779oCOFQmFlgA=
+=LtCY
 -----END PGP SIGNATURE-----

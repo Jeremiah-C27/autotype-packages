@@ -1,4 +1,11 @@
-# Install through apt or winget
+# Autotype
+
+[Downloads and screenshots](https://jeremiah-c27.github.io/autotype-packages/) · [Release notes](https://github.com/Jeremiah-C27/autotype-packages/releases/latest) · [Wayland setup](wayland.md)
+
+Enter text, choose a delay and click **Start typing**. Focus the destination
+before the countdown ends. Open **Shortcuts** to set up global Start and Stop keys.
+
+![Autotype editor](editor-dark.png)
 
 The source repository stays private. Public package downloads and apt metadata
 live in [autotype-packages](https://github.com/Jeremiah-C27/autotype-packages).
@@ -10,7 +17,7 @@ Close the app before updating it. Your shortcut preferences survive upgrades.
 Ubuntu 22.04+ and Debian 12+ can install the `.deb` directly:
 
 ```sh
-sudo apt install ./autotype_1.5.0-1_amd64.deb
+sudo apt install ./autotype_1.6.0-1_amd64.deb
 ```
 
 The package installs `/usr/bin/autotype`, an application-menu entry and the GUI
@@ -38,7 +45,8 @@ remove `/etc/apt/sources.list.d/autotype.list` and `/etc/apt/keyrings/autotype.g
 
 ## Windows
 
-Once Microsoft's community submission is accepted:
+Install the current WinGet catalog version or update an existing installation.
+New releases may take time to reach the catalog.
 
 ```powershell
 winget install --id JeremiahC27.Autotype --exact
@@ -49,26 +57,22 @@ This installs the native portable executable and the `autotype` command. It does
 not run a custom installer or require Node/Rust. Uninstall with
 `winget uninstall --id JeremiahC27.Autotype --exact`.
 
-While catalog review is pending, the public downloads repository contains the
-executable and a three-file winget manifest set. On a Windows PC with local
-manifests enabled, validate and install the downloaded manifest folder:
+For 1.6.0, download the portable executable or extract the [WinGet manifests](https://github.com/Jeremiah-C27/autotype-packages/releases/download/v1.6.0/autotype-winget-1.6.0.zip).
+On a Windows PC with local manifests enabled, run these commands from the extraction directory.
 
 ```powershell
-winget validate .\winget\manifests\j\JeremiahC27\Autotype\1.5.0
-winget install --manifest .\winget\manifests\j\JeremiahC27\Autotype\1.5.0
+winget validate .\winget\manifests\j\JeremiahC27\Autotype\1.6.0
+winget install --manifest .\winget\manifests\j\JeremiahC27\Autotype\1.6.0
 ```
 
 Enabling local manifests requires an elevated terminal:
 `winget settings --enable LocalManifestFiles`.
 The final executable URL is public and its SHA-256 is pinned in the manifest.
-Normal catalog installation becomes available after Microsoft's review/indexing;
-a prepared manifest or opened pull request alone is not a catalog listing.
 
 ## Feed maintenance
 
-Release packages are built and checked by the app's private source CI. This
-repository publishes only distribution files, manifests, documentation and the
-apt metadata generator; it does not contain the Rust application source.
+Release packages are built from the private app repository. This repository
+contains distribution files, manifests, documentation and the apt metadata generator.
 
 The monthly refresh workflow re-signs the feed and deploys it to GitHub Pages.
 Its signing material is stored in the repository's Actions secret, outside the

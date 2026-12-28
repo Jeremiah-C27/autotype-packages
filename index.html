@@ -1,17 +1,91 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Autotype downloads</title>
-<style>body{max-width:760px;margin:64px auto;padding:0 24px;background:#141821;color:#e8edf7;font:16px/1.6 system-ui}h1{font-size:36px}a{color:#91b5ff}pre{padding:18px;background:#222938;border-radius:10px;overflow:auto;white-space:pre-wrap}small{color:#b3bccd}</style>
-<h1>Autotype</h1><p>A compact typing app for Windows and Linux, with custom Start/Stop shortcuts, instant typing, adjustable delay and dark/light themes.</p>
-<p><a href="https://github.com/Jeremiah-C27/autotype-packages/releases/latest">Download Windows or Linux packages</a> · <a href="https://github.com/Jeremiah-C27/autotype-packages#readme">Installation guide</a></p>
-<h2>Debian / Ubuntu</h2><p>Add the signed apt feed once, then use your usual package updates.</p>
-<pre>sudo install -d -m 0755 /etc/apt/keyrings
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Download Autotype for Windows and Linux. Type a prepared message into the focused field with a countdown or keyboard shortcut.">
+  <title>Autotype · Windows and Linux downloads</title>
+  <link rel="icon" href="autotype.svg">
+  <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="wordmark" href="./"><img src="autotype.svg" width="36" height="36" alt="">Autotype</a>
+    <nav aria-label="Main">
+      <a href="#install">Install</a>
+      <a href="https://github.com/Jeremiah-C27/autotype-packages/releases">Releases <span aria-hidden="true">↗</span></a>
+      <a class="repo" href="https://github.com/Jeremiah-C27/autotype-packages" aria-label="Autotype packages on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1a11 11 0 0 0-3.48 21.43c.55.1.75-.24.75-.53v-2.05c-3.06.67-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.69.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.91.1-.71.39-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.42-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .93-.3 3.03 1.12a10.6 10.6 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.61 1.51.23 2.63.12 2.91.71.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.02 5.43.4.35.75 1.02.75 2.06v2.99c0 .29.2.64.75.53A11 11 0 0 0 12 1Z"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="intro">
+      <div class="pitch">
+        <a class="version" href="https://github.com/Jeremiah-C27/autotype-packages/releases/tag/v1.6.0"><i></i> Version 1.6.0 <span aria-hidden="true">→</span></a>
+        <h1 id="intro">Your text,<br><em>right on cue.</em></h1>
+        <p>Write it once. Set a delay, switch windows, and Autotype types your text into the field you choose.</p>
+        <div class="downloads">
+          <a class="download" href="https://github.com/Jeremiah-C27/autotype-packages/releases/download/v1.6.0/autotype.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 4.4 10.5 3v8.1H2zm10-1.6 10-1.5v9.8H12zM2 12.6h8.5v8.2L2 19.5zm10 0h10v10l-10-1.5z"/></svg>
+            Windows <span>.exe</span>
+          </a>
+          <a class="download secondary" href="https://github.com/Jeremiah-C27/autotype-packages/releases/download/v1.6.0/autotype_1.6.0-1_amd64.deb">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 2 10 5.4v9.2L12 22 2 16.6V7.4zM2 7.4 12 13l10-5.6M12 13v9M7 4.7l10 5.5"/></svg>
+            Linux <span>.deb</span>
+          </a>
+        </div>
+        <p class="meta">64-bit only <b>·</b> <a href="https://github.com/Jeremiah-C27/autotype-packages/releases/download/v1.6.0/autotype-linux-x64.tar.gz">Linux archive</a> <b>·</b> <a href="https://github.com/Jeremiah-C27/autotype-packages/releases/download/v1.6.0/SHA256SUMS.txt">Checksums</a></p>
+      </div>
+      <figure>
+        <div class="screen"><img id="screenshot" src="editor-dark.png" width="1040" height="720" alt="Autotype editor with a prepared message and a 2.5 second delay"></div>
+        <figcaption hidden>
+          <div role="group" aria-label="App screenshot">
+            <button type="button" data-view="editor" aria-pressed="true">Editor</button>
+            <button type="button" data-view="shortcuts" aria-pressed="false">Shortcuts</button>
+          </div>
+          <button type="button" id="theme" aria-label="Show light screenshot" title="Show light screenshot">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+          </button>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="install" id="install" aria-labelledby="install-title">
+      <div class="wrap">
+        <div class="guide">
+          <h2 id="install-title">Prefer the terminal?</h2>
+          <p>Pick a package manager for installation and updates. Close Autotype before upgrading.</p>
+          <a href="https://github.com/Jeremiah-C27/autotype-packages#readme">Installation guide <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="instructions">
+          <details open>
+            <summary>WinGet <small>Windows x64</small></summary>
+            <div class="command"><pre><code>winget install --id JeremiahC27.Autotype --exact</code></pre></div>
+            <p>WinGet installs the latest catalog version. For 1.6.0 right away, use the Windows download above.</p>
+          </details>
+          <details>
+            <summary>APT <small>Ubuntu 22.04+ · Debian 12+</small></summary>
+            <p>Add the signed repository once. Check the <a href="apt/key-fingerprint.txt">key fingerprint</a> before installing.</p>
+            <div class="command"><pre><code>sudo install -d -m 0755 /etc/apt/keyrings
 curl -fsSL https://jeremiah-c27.github.io/autotype-packages/apt/autotype-archive-keyring.gpg | sudo tee /etc/apt/keyrings/autotype.gpg &gt;/dev/null
 sudo chmod 0644 /etc/apt/keyrings/autotype.gpg
 echo 'deb [arch=amd64 signed-by=/etc/apt/keyrings/autotype.gpg] https://jeremiah-c27.github.io/autotype-packages/apt/ stable main' | sudo tee /etc/apt/sources.list.d/autotype.list &gt;/dev/null
 sudo apt update
-sudo apt install autotype</pre>
-<p><small>Ubuntu 22.04+ / Debian 12+, amd64. <a href="apt/key-fingerprint.txt">Signing-key fingerprint</a>. Wayland needs desktop keyboard-control and shortcut permissions.</small></p>
-<h2>Windows</h2><p>The portable executable works now. The winget catalog command will become available after Microsoft accepts the community submission:</p>
-<pre>winget install --id JeremiahC27.Autotype --exact</pre>
-<p><small>Windows x64. The installation guide also covers local winget manifests while review is pending.</small></p></html>
+sudo apt install autotype</code></pre></div>
+            <p>Open Autotype from your applications menu or run <code>autotype</code>.</p>
+          </details>
+          <details>
+            <summary>npm &amp; Bun <small>Windows · Linux</small></summary>
+            <p>Run the latest version published to <a href="https://www.npmjs.com/package/autotype-rs">npm</a> using either command.</p>
+            <div class="command"><pre><code>npx autotype-rs@latest</code></pre></div>
+            <div class="command"><pre><code>bunx --bun autotype-rs@latest</code></pre></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Autotype runs locally. Your text stays in memory.</span><a href="https://github.com/Jeremiah-C27/autotype-packages/blob/main/wayland.md">Wayland setup ↗</a></footer>
+</body>
+</html>

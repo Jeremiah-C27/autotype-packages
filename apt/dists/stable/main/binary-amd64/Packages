@@ -18,3 +18,23 @@ Description: Type text with a countdown or custom global shortcuts
  adjustable delay and dark/light themes. Supports X11 and Wayland;
  Wayland requires desktop keyboard-control permission.
 
+Package: autotype
+Version: 1.6.0-1
+Architecture: amd64
+Maintainer: Jeremiah-C27 <170050075+Jeremiah-C27@users.noreply.github.com>
+Installed-Size: 7037
+Depends: libc6 (>= 2.35), libgcc-s1, libegl1, libgl1, libx11-6, libx11-xcb1, libxcursor1, libxfixes3, libxi6, libxrandr2, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libwayland-cursor0, libwayland-egl1
+Recommends: xdg-desktop-portal
+Filename: pool/main/a/autotype/autotype_1.6.0-1_amd64.deb
+Size: 2479292
+MD5sum: 514b0146230233130fd6224036a080b4
+SHA1: 2bca987b7a148e41f832892787bd00e8db63a0f0
+SHA256: 273bc39cf567d42c40a21f6ccc1bceeded0c387d918e44d46ca90fc285e487a8
+Section: utils
+Priority: optional
+Homepage: https://www.npmjs.com/package/autotype-rs
+Description: Type text with a countdown or custom global shortcuts
+ Compact Rust desktop app with instant Start, custom Start/Stop shortcuts,
+ adjustable delay and dark/light themes. Supports X11 and Wayland;
+ Wayland requires desktop keyboard-control permission.
+

@@ -1,12 +1,12 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
-Valid-Until: Sun, 28 Mar 2027 08:16:43 GMT
+Valid-Until: Thu, 01 Apr 2027 12:52:11 GMT
 Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 28 Dec 2026 08:16:43 +0000
+Date: Fri, 01 Jan 2027 12:52:11 +0000
 Label: Autotype
 Origin: Autotype
 Suite: stable
@@ -24,8 +24,8 @@ SHA512:
  75f003e717550f3d73e8e0c27c674f7e6d51e1bbdf62ce84a09cc8d68958b20c693e12e1734b83a2f7fafb7f7790268c37dcfff1f2f7678523ff427a13d2ae6a              758 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQTXgAySIH957WneizHPdZYS7bP9JAUCazIa6wAKCRDPdZYS7bP9
-JMOHAP9HlTQ27K7TyhUQ7zeXToOcFyJKfhDaeLenLGNueOcx8gD/SkNsWxzOqRmW
-UIsVM/1mBNMKCxXQNhHYqUPHvpBzYAo=
-=Gicv
+iHUEARYIAB0WIQTXgAySIH957WneizHPdZYS7bP9JAUCazehewAKCRDPdZYS7bP9
+JPX0AP4ib9zz091FRRwavB/9UE6ZFDBPDo8sAVXOct/E0Rgd+AD/ZJpV3+d3qdWx
+2Um1bWpTQ1R70qtCMDfpopwHtW076g0=
+=APdV
 -----END PGP SIGNATURE-----
